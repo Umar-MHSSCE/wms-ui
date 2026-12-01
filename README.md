@@ -4,10 +4,10 @@ A 5x5 warehouse (locations A1 to E5, A1 is the transfer point) with a live map, 
 
 | | |
 | --- | --- |
-| UI repository (this one) | `<UI_REPO_URL>` |
-| API repository | `<API_REPO_URL>` (setup in its `README.md`) |
-| Hosted UI | `<HOSTED_UI_URL>` |
-| Hosted API | `<HOSTED_API_URL>` (health check: `/health/`) |
+| UI repository (this one) | `https://github.com/Umar-MHSSCE/wms-ui.git` |
+| API repository | `https://github.com/Umar-MHSSCE/wms-api.git` (setup in its `README.md`) |
+| Hosted UI | `https://wms-theta-beige.vercel.app` |
+| Hosted API | `https://wms-api-k3d7.onrender.com` (health check: `/health/`) |
 
 Documents: [DESIGN.md](DESIGN.md) (decisions, workflows, the history chart) and [AI_USAGE.md](AI_USAGE.md) (how AI was used and checked).
 
