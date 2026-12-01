@@ -77,20 +77,21 @@ export default function AppShell() {
           sx={{
             // Flush with the top and both sides: only the bottom corners are round.
             borderRadius: '0 0 20px 20px',
-            px: { xs: 1.5, sm: 3 },
-            py: { xs: 1, sm: 1.75 },
+            px: { xs: 2, sm: 3 },
+            py: { xs: 1.75, sm: 1.75 },
+            minHeight: { xs: 68, sm: 72 },
             display: 'flex',
             alignItems: 'center',
-            columnGap: { xs: 1, sm: 3 },
+            columnGap: { xs: 1.25, sm: 3 },
           }}
         >
           <Box sx={{ display: 'flex', alignItems: 'center', gap: 1.25, mr: 'auto', minWidth: 0 }}>
             {/* A1, the transfer point, as the brand mark. */}
             <Box
               aria-hidden
-              sx={{ width: 14, height: 14, borderRadius: '4px', bgcolor: cellColors.transfer.border }}
+              sx={{ width: 18, height: 18, borderRadius: '5px', bgcolor: cellColors.transfer.border }}
             />
-            <Typography sx={{ fontWeight: 800, letterSpacing: '-0.02em' }}>Warehouse</Typography>
+            <Typography sx={{ fontWeight: 800, letterSpacing: '-0.02em', fontSize: { xs: 18, sm: 20 } }}>Warehouse</Typography>
           </Box>
 
           {/* Desktop / tablet: links inline. */}
@@ -132,7 +133,7 @@ export default function AppShell() {
               pl: 0.5,
               pr: { xs: 0.5, sm: 1.25 },
               gap: 1,
-              minHeight: 36,
+              minHeight: 44,
               minWidth: 0,
             }}
           >
@@ -163,8 +164,8 @@ export default function AppShell() {
             onClick={(event) => setNavAnchor(event.currentTarget)}
             sx={{
               display: { xs: 'inline-flex', md: 'none' },
-              width: 36,
-              height: 36,
+              width: 44,
+              height: 44,
               color: 'secondary.main',
               border: '1px solid rgba(255,255,255,0.95)',
               bgcolor: 'rgba(255,255,255,0.72)',
@@ -236,7 +237,7 @@ export default function AppShell() {
         id="main"
         tabIndex={-1}
         maxWidth="lg"
-        sx={{ px: { xs: 1, sm: 3 }, py: { xs: 1.5, sm: 1.75 }, outline: 'none' }}
+        sx={{ px: { xs: 2, sm: 3 }, pt: { xs: 3, sm: 2.5 }, pb: { xs: 4, sm: 3 }, outline: 'none' }}
       >
         <Outlet />
       </Container>
