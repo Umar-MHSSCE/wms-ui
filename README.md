@@ -13,7 +13,7 @@ Documents: [DESIGN.md](DESIGN.md) (decisions, workflows, the history chart) and 
 
 **Demo users:** `demo_admin`, `demo_auditor`, `demo_technician`. Hosted passwords are given only in the submission form. Locally you choose your own (below).
 
-**Hosted note:** the free hosting sleeps when idle, so the first request after a pause can take up to a minute. Open the login page, wait, then sign in.
+**Hosted note:** the free API host sleeps after 15 minutes without traffic. A free uptime monitor pings `/health/` every 5 minutes to keep it awake, but the first request after a long gap can still take up to a minute. Open the login page, wait, then sign in.
 
 ## Runtimes
 
