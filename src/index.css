@@ -1,0 +1,7 @@
+/* Layout and colour come from the MUI theme + CssBaseline.
+   Only keep what the theme cannot express. */
+html,
+body,
+#root {
+  min-height: 100%;
+}

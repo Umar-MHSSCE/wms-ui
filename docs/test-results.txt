@@ -1,0 +1,30 @@
+
+> wms-ui@0.0.0 test
+> playwright test
+
+
+Running 21 tests using 1 worker
+
+  ✓   1 [chromium] › e2e\access-control.spec.ts:8:5 › signing in › a wrong password is rejected and the user stays on the login page (7.3s)
+  ✓   2 [chromium] › e2e\access-control.spec.ts:18:5 › signing in › opening a protected page while signed out redirects to login (2.3s)
+  ✓   3 [chromium] › e2e\access-control.spec.ts:23:5 › signing in › signing out ends the session (6.8s)
+  ✓   4 [chromium] › e2e\access-control.spec.ts:40:9 › role based navigation (UI) › admin sees only the sections that role may use (4.4s)
+  ✓   5 [chromium] › e2e\access-control.spec.ts:40:9 › role based navigation (UI) › auditor sees only the sections that role may use (4.7s)
+  ✓   6 [chromium] › e2e\access-control.spec.ts:40:9 › role based navigation (UI) › technician sees only the sections that role may use (4.6s)
+  ✓   7 [chromium] › e2e\access-control.spec.ts:51:5 › role based navigation (UI) › a technician typing the dashboard URL gets an access message, not the dashboard (5.4s)
+  ✓   8 [chromium] › e2e\access-control.spec.ts:67:5 › role enforcement in the API › requests without a token are rejected (170ms)
+  ✓   9 [chromium] › e2e\access-control.spec.ts:72:5 › role enforcement in the API › a technician cannot read the dashboard or the user list (1.7s)
+  ✓  10 [chromium] › e2e\access-control.spec.ts:78:5 › role enforcement in the API › an auditor is read-only: dashboard yes, load/unload/users no (1.7s)
+  ✓  11 [chromium] › e2e\access-control.spec.ts:91:5 › role enforcement in the API › an admin can read the user list (1.6s)
+  ✓  12 [chromium] › e2e\access-control.spec.ts:98:5 › user administration › an admin creates an auditor who can sign in, then removes their access (18.9s)
+  ✓  13 [chromium] › e2e\auditor-and-live-view.spec.ts:28:3 › auditor › can inspect pallets on the map but has no stock controls (4.5s)
+  ✓  14 [chromium] › e2e\auditor-and-live-view.spec.ts:43:3 › auditor › dashboard figures match the API and the pallet table is searchable (6.2s)
+  ✓  15 [chromium] › e2e\auditor-and-live-view.spec.ts:70:3 › changes made in another session › appear on an open map within five seconds, without reloading (10.3s)
+  ✓  16 [chromium] › e2e\auditor-and-live-view.spec.ts:90:3 › on a phone-sized screen › the whole 5x5 floor fits without sideways scrolling (3.7s)
+  ✓  17 [chromium] › e2e\stock-workflow.spec.ts:39:3 › technician loads and unloads pallets › loading a pallet shows it on the map with its details and stores it (6.3s)
+  ✓  18 [chromium] › e2e\stock-workflow.spec.ts:62:3 › technician loads and unloads pallets › unloading a pallet frees the location and removes it from stock (5.2s)
+  ✓  19 [chromium] › e2e\stock-workflow.spec.ts:79:3 › technician loads and unloads pallets › a duplicate barcode is rejected next to the field and nothing is stored (5.7s)
+  ✓  20 [chromium] › e2e\stock-workflow.spec.ts:98:3 › technician loads and unloads pallets › an invalid quantity is caught in the form before anything is sent (5.1s)
+  ✓  21 [chromium] › e2e\stock-workflow.spec.ts:111:3 › technician loads and unloads pallets › if someone else fills the chosen slot while the dialog is open, the form says so (7.3s)
+
+  21 passed (2.0m)
